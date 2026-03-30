@@ -1,0 +1,20 @@
+{
+  "name": "first-ai-app",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "server": "node index.js",
+    "client": "npm run dev --prefix client",
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.1019.0",
+    "fastify": "^5.8.4",
+    "openai": "^6.33.0"
+  }
+}
